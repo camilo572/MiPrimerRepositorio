@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Naves Espaciales</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #000010, #000000);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 20px;
+      background: #111133;
+      text-shadow: 0 0 10px cyan;
+    }
+    h1 {
+      font-size: 3em;
+    }
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 30px;
+    }
+    .nave {
+      background: #222;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 10px;
+      width: 280px;
+      transition: transform 0.3s;
+    }
+    .nave:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px cyan;
+    }
+    .nave img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      background: #111133;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Explorando Naves Espaciales</h1>
+    <p>Un recorrido por la historia y el futuro de la exploración espacial.</p>
+  </header>
+
+  <section class="galeria">
+    <div class="nave">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Apollo_11_insignia.png" alt="Apollo 11">
+      <h2>Apollo 11</h2>
+      <p>La misión que llevó al hombre a la Luna en 1969, con Neil Armstrong y Buzz Aldrin.</p>
+    </div>
+    <div class="nave">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_QvPVF4Yel6DOotjxrQYf2ndjKA-FGY3Ccy-0Bb2_XAAKGAaUw6GWSGQ&s=10" alt="Challenger">
+      <h2>Challenger</h2>
+      <p>Transbordador espacial de la NASA, símbolo de la era de vuelos reutilizables.</p>
+    </div>
+    <div class="nave">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3_FIdp1HGRmj3Z7VoRs4dRC8eGPZD5OjYDyNo-D37oA&s=10" alt="Crew Dragon">
+      <h2>Crew Dragon</h2>
+      <p>Nave moderna de SpaceX, diseñada para transportar astronautas a la Estación Espacial Internacional.</p>
+    </div>
+    <div class="nave">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Orion_Snaps_a_Selfie_During_External_Inspection_%28vertical%29.jpg/330px-Orion_Snaps_a_Selfie_During_External_Inspection_%28vertical%29.jpg" alt="Artemis Orion">
+      <h2>Artemis Orion</h2>
+      <p>Parte del programa Artemis de la NASA, que busca regresar a la Luna y preparar misiones a Marte.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>🌌 Proyecto académico sobre naves espaciales | Inspirado en la exploración del universo</p>
+  </footer>
+</body>
+</html>
